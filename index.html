@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mohammad Ali - Landing Page</title>
+  <meta name="description" content="Simple, high-converting landing page made with Tailwind CSS." />
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* small custom styles */
+    .hero-bg { background: linear-gradient(135deg, rgba(59,130,246,0.08), rgba(16,185,129,0.04)); }
+  </style>
+</head>
+<body class="antialiased text-gray-800 bg-white">
+  <!-- NAV -->
+  <header class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-3">
+      <div class="w-10 h-10 rounded-full bg-gradient-to-br from-green-400 to-blue-500 flex items-center justify-center text-white font-bold">MA</div>
+      <div>
+        <h1 class="text-lg font-semibold">Mohammad Ali</h1>
+        <p class="text-sm text-gray-500">Khalid Homoeo Hall</p>
+      </div>
+    </a>
+    <nav class="hidden md:flex gap-6 items-center text-sm">
+      <a href="#features" class="hover:text-green-600">Features</a>
+      <a href="#pricing" class="hover:text-green-600">Services</a>
+      <a href="#contact" class="text-white bg-green-500 px-4 py-2 rounded-lg shadow hover:opacity-95">Contact</a>
+    </nav>
+    <button class="md:hidden p-2 rounded-md border" aria-label="menu">☰</button>
+  </header>
+
+  <!-- HERO -->
+  <main class="hero-bg">
+    <section class="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">প্রাকৃতিক আর শীতল - আপনার সুস্থতার জন্য</h2>
+        <p class="mt-4 text-gray-600 text-lg">Khalid Homoeo Hall-এ আমরা অনুভব করি প্রতিটি রোগের পেছনে একটি কারণ আছে। নির্ভরযোগ্য হোমিওপ্যাথিক চিকিৎসা এবং ব্যক্তিগত পরামর্শ দিয়ে আমরা আপনাকে ফিরিয়ে দেবেন সুস্থ জীবনে।</p>
+
+        <div class="mt-6 flex gap-4">
+          <a href="#contact" class="inline-block bg-green-500 text-white px-6 py-3 rounded-lg font-medium shadow hover:opacity-95">অ্যাপয়েন্টমেন্ট নিন</a>
+          <a href="#features" class="inline-block border border-gray-300 px-6 py-3 rounded-lg text-sm">আরও জানুন</a>
+        </div>
+
+        <ul class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-gray-700">
+          <li>✔️ প্রাকৃতিক ও নিরাপদ ওষুধ</li>
+          <li>✔️ ব্যক্তিগত কনসালটেশন</li>
+          <li>✔️ অনুগামী রিপোর্ট ও ফলোআপ</li>
+          <li>✔️ অনলাইন/অফলাইন সেবা</li>
+        </ul>
+      </div>
+
+      <div class="relative">
+        <!-- Image shown here -->
+        <img src="./img/download.jpeg" alt="Homeopathy" class="rounded-2xl shadow-xl w-full object-cover max-h-96" />
+        <!-- <div class="absolute bottom-4 left-4 bg-white/80 backdrop-blur-sm px-4 py-2 rounded-lg shadow-md">
+          <p class="text-sm font-medium">Trusted Homeopathic Care — Khalid Homoeo Hall</p>
+        </div> -->
+      </div>
+    </section>
+  </main>
+
+  <!-- FEATURES -->
+  <section id="features" class="max-w-6xl mx-auto px-6 py-12">
+    <h3 class="text-2xl font-bold">আমাদের পরিষেবাসমূহ</h3>
+    <p class="mt-2 text-gray-600">বিস্তারিত ও ব্যক্তিগত কেয়ার প্ল্যান — রোগী কেন্দ্রিক ও ফলাফলভিত্তিক চিকিৎসা।</p>
+
+    <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="p-6 border rounded-lg">
+        <h4 class="font-semibold">চিকিৎসা মূল্যায়ন</h4>
+        <p class="mt-2 text-sm text-gray-600">সম্পূর্ণ ইতিহাস নিয়ে কাস্টম রিমেডি সেট করা হয়।</p>
+      </div>
+      <div class="p-6 border rounded-lg">
+        <h4 class="font-semibold">চিকিৎসা ও ফলোআপ</h4>
+        <p class="mt-2 text-sm text-gray-600">পরবর্তী ভিজিট বা অনলাইন ফলোআপে উন্নতির রিপোর্ট।</p>
+      </div>
+      <div class="p-6 border rounded-lg">
+        <h4 class="font-semibold">পরামর্শ ও জীবনযাপন</h4>
+        <p class="mt-2 text-sm text-gray-600">খাওয়া-দাওয়া ও জীবনধারা সম্পর্কিত সহজ নির্দেশিকা।</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING / SERVICES -->
+  <section id="pricing" class="max-w-6xl mx-auto px-6 py-12 bg-gray-50 rounded-t-lg">
+    <h3 class="text-2xl font-bold">Service Plans</h3>
+    <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="p-6 bg-white rounded-lg shadow-sm">
+        <h4 class="font-semibold text-lg">Basic</h4>
+        <p class="mt-2 text-sm text-gray-600">Initial consultation + basic remedy plan</p>
+        <p class="mt-4 font-bold text-xl">৳ 500</p>
+        <a href="#contact" class="mt-4 inline-block text-sm">Get Started →</a>
+      </div>
+      <div class="p-6 bg-white rounded-lg shadow-sm border-2 border-green-200">
+        <h4 class="font-semibold text-lg">Standard</h4>
+        <p class="mt-2 text-sm text-gray-600">Full consultation, remedies and 2 follow-ups</p>
+        <p class="mt-4 font-bold text-xl">৳ 1200</p>
+        <a href="#contact" class="mt-4 inline-block text-sm">Get Started →</a>
+      </div>
+      <div class="p-6 bg-white rounded-lg shadow-sm">
+        <h4 class="font-semibold text-lg">Premium</h4>
+        <p class="mt-2 text-sm text-gray-600">Personalized long-term care plan</p>
+        <p class="mt-4 font-bold text-xl">৳ 2500</p>
+        <a href="#contact" class="mt-4 inline-block text-sm">Get Started →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="max-w-3xl mx-auto px-6 py-12">
+    <h3 class="text-2xl font-bold">Contact / Appointment</h3>
+    <p class="mt-2 text-gray-600">নিচের ফর্মটি পূরণ করলে আমরা দ্রুত যোগাযোগ করবো।</p>
+
+    <form class="mt-6 grid grid-cols-1 gap-4" onsubmit="handleSubmit(event)">
+      <input required name="name" placeholder="আপনার নাম" class="px-4 py-3 border rounded-lg" />
+      <input required name="phone" placeholder="মোবাইল নম্বর" class="px-4 py-3 border rounded-lg" />
+      <input name="email" placeholder="ইমেইল (ঐচ্ছিক)" class="px-4 py-3 border rounded-lg" />
+      <textarea name="message" rows="4" placeholder="আপনার সমস্যা বা বার্তা" class="px-4 py-3 border rounded-lg"></textarea>
+      <div class="flex gap-3">
+        <button type="submit" class="bg-green-500 text-white px-6 py-3 rounded-lg">পাঠিয়ে দিন</button>
+        <button type="reset" class="px-6 py-3 border rounded-lg">রিসেট</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="mt-12 border-t py-8">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-sm text-gray-600">© "Khalid Homoeo Hall" — All rights reserved.</p>
+      <p class="text-sm text-gray-600">Address: Kushtia / Mirpur • Phone: +8801XXXXXXXXX</p>
+    </div>
+  </footer>
+
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      // fake submit demo — you can replace with your own endpoint
+      const data = Object.fromEntries(new FormData(e.target).entries());
+      alert('ধন্যবাদ ' + (data.name || '') + '! আমরা শীঘ্রই যোগাযোগ করবো.');
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
